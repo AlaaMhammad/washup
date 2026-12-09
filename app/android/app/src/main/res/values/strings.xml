@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WashUp</string>
+    <string name="title_activity_main">WashUp</string>
+    <string name="package_name">com.abood.washup</string>
+    <string name="custom_url_scheme">com.abood.washup</string>
+</resources>
